@@ -85,6 +85,11 @@ $ docker run -it --rm -p 8080:8080 jboss/wildfly
 ```
 **Note:** You may add as many *-p* parameters as needed.
 
+### Running a program on in an existing container
+```
+$ docker exec -i -t [container name or ID] [program]
+```
+
 ## Using Dockerfiles
 See [Dockerfile Best Practices](https://docs.docker.com/articles/dockerfile_best-practices/).
 
