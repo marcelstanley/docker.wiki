@@ -4,4 +4,4 @@ This repository contains some lessons I learned by using [Docker](http://www.doc
 
 ## How to's
 
-To check some how to's, go to 
+The [How to's](https://github.com/marcelstanley/docker/wiki/How-to's) list some useful recipes.
