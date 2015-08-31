@@ -38,6 +38,11 @@ $ docker rmi [image ID or name]
 ```
 **Note:** When an image is removed, all related containers are removed as well.
 
+### Removing all dangling images (aka cleaning up)
+```
+$ docker rmi $(docker images --quiet --filter "dangling=true")
+```
+
 ### Extending images
 Create a Dockerfile extending an existing image and add some layers to it by copying files (using the **ADD** command), executing commands (using the **CMD** command), etc.
 **Dockerfile:**
